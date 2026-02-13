@@ -1,4 +1,4 @@
-# Hello, World! 👋 I'm Luís Gabriel Azeredo
+# Hello, World! 👋 I'm Luís Azeredo
 
 🚀 Systems Analysis & Development Student | Data Analysis & Automation  
 🇧🇷 Brazil  
