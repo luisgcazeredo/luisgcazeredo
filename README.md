@@ -1,13 +1,15 @@
 # Hello, World! 👋 I'm Luís Azeredo
 
-🚀 Systems Analysis & Development Student | Data Analysis & Automation  
+⚙️ Automation & AI Intern | Integrations · Webhooks · AI Agents  
+🎓 Systems Analysis & Development @ FATEC  
 🇧🇷 Brazil  
 
-I’m currently in the 3rd semester of Systems Analysis and Development at FATEC, with a technical background in Information Technology.
+I build the automations that keep a business running without anyone having to click a button: a purchase lands on a
+webhook, the student gets enrolled, added to the right WhatsApp group and tagged in the CRM — and if any step fails,
+someone finds out before the customer does.
 
-I’m focused on understanding how data is structured, processed, and interpreted. My main interest lies in Data Analysis — exploring patterns, organizing information, and transforming raw datasets into meaningful insights that support decision-making.
-
-I’m continuously developing my skills in SQL, Python, and data organization to build a strong analytical foundation.
+Since August 2026 I've been working as an **Automation & AI intern**, connecting sales platforms, chat tools, CRMs and
+LLMs with **n8n**, APIs and a bit of code where no-code isn't enough.
 
 ---
 
@@ -27,48 +29,63 @@ I’m continuously developing my skills in SQL, Python, and data organization to
 
 ---
 
-## 📈 Professional Interest in Data Analysis
+## ⚡ What I Work With
 
-I’m developing a strong interest in data analysis and how structured information can drive smarter decisions.
-
-My focus is on learning how to transform raw datasets into organized, interpretable insights using SQL and Python, while improving logical thinking and analytical reasoning.
-
+- **Workflow automation** — n8n flows in production: webhooks, retries, error branches, scheduled jobs
+- **Integrations** — REST APIs and webhooks between checkout, membership, CRM, chat and Google platforms
+- **Chat automation** — ManyChat funnels and WhatsApp group management, from lead capture to onboarding
+- **AI & LLMs** — AI agents, prompt design and LLM pipelines that turn unstructured content into usable data
+- **Monitoring** — end-to-end checks and error alerts, so broken flows get noticed and fixed fast
+- **Data** — exports, segmentations and dashboards for marketing and operations teams
 
 ---
 
-## 🧠 What I’m Exploring
+## 🧩 Things I've Built
 
-- Relational databases and SQL queries  
-- Python for data manipulation and analysis
-- Data visualization with Python (charts and graphical analysis)  
-- Data cleaning and organization  
-- Process automation  
-- APIs & system integrations  
-- Logical thinking and structured problem solving  
+- 🛒 **Purchase → onboarding pipeline:** a sale triggers a webhook that creates or picks the right WhatsApp group,
+  sends the welcome messages and handles failures without losing the student
+- 📥 **Lead capture to CRM:** landing page forms wired to the CRM through webhooks, with a daily end-to-end test
+  that submits a real lead and checks it arrived
+- 🚨 **Workflow error monitor:** lists every failed n8n execution in a time window, with a direct link to each one
+- 🎓 **Enrollment fixes at scale:** scripts that find and correct student access on a membership platform via API
+- 🧠 **AI knowledge base:** a podcast archive turned into a searchable knowledge base with LLMs
+- 📊 **Internal web app:** a tool for the paid traffic team to log and review ad tests, with role-based login
 
 ---
 
 ## 🛠️ Tech Stack
 
+### Automation & Integrations
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![ManyChat](https://img.shields.io/badge/ManyChat-0084FF?style=for-the-badge)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-2F2F2F?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
+
+### AI
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-412991?style=for-the-badge)
+
 ### Programming & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-
-### Web & Development
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Tools & Workflow
+### Web & Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
 ---
 
@@ -82,12 +99,12 @@ My focus is on learning how to transform raw datasets into organized, interpreta
 
 ## 🎯 Current Focus
 
-- Strengthening SQL fundamentals and query performance  
-- Improving data cleaning and transformation skills  
-- Building practical projects focused on data analysis  
-- Preparing for internship opportunities in the data field  
+- Building AI agents that act on real tools, not just answer questions
+- Making automations observable: logs, alerts and self-healing retries
+- Going deeper into APIs, webhooks and event-driven design
+- Growing from intern to a solid automation & AI engineer
 
 ---
 
-⭐ Always learning  
-🤝 Open to internship opportunities and collaborations
+⭐ Always automating something  
+🤝 Open to talk about automation, integrations and AI
