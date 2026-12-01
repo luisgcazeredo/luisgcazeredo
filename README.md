@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=52&duration=3000&pause=1500&color=0084FF&center=true&vCenter=true&width=700&height=90&lines=Lu%C3%ADs+Azeredo" alt="Luís Azeredo" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1500&color=0084FF&center=true&vCenter=true&width=600&height=70&lines=Lu%C3%ADs+Azeredo" alt="Luís Azeredo" />
 </p>
 
 <p align="center">
@@ -12,14 +12,15 @@
   <a href="https://github.com/luisgcazeredo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-### What I do
+### What I do (and what I'm still figuring out)
 
 I like the part of software nobody sees: the thing that fires at 3 a.m., retries when it fails and tells you when it can't recover. Lately that means getting AI agents to do real work inside that machinery, not just chat next to it.
 
-- I automate the boring stuff until it stops needing me (n8n, webhooks, ManyChat)
-- I teach LLM agents to use real tools, and to ask each other for help
-- I keep the data somewhere sensible: SQL, Supabase, Firebase
-- I add alerts, so when something breaks I hear about it first, not the user
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=7D8590&center=true&vCenter=true&width=700&height=40&lines=%3E+automating+the+boring+stuff+until+it+stops+needing+me;%3E+teaching+LLM+agents+to+use+real+tools;%3E+making+agents+ask+each+other+for+help;%3E+keeping+data+somewhere+sensible;%3E+learning+RAG+and+multi-agent+systems;%3E+learning+RLS+so+the+wrong+user+cannot+read+the+wrong+row;%3E+testing+automations+like+they+are+code" alt="automating, agents, data, learning" />
+</p>
+
+On the study list: multi-agent systems, event-driven design, RAG and row-level security. Yes, I know "testing automations like code" sounds like something I should have been doing all along.
 
 ### Main project
 
@@ -46,14 +47,6 @@ I like the part of software nobody sees: the thing that fires at 3 a.m., retries
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 </p>
 
-### Studying and building toward
-
-- Multi-agent systems: how to split work, share context and keep agents from stepping on each other
-- Event-driven design, queues and idempotent automations
-- Retrieval and knowledge bases built on LLMs
-- Row-level security and access control in Postgres and Supabase
-- Testing automations the way you test code
-
 <p align="center">
   <img height="170" src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
   <img height="170" src="https://github-readme-stats-luis.vercel.app/api/top-langs/?username=luisgcazeredo&layout=compact&theme=github_dark&hide_border=true" />
@@ -65,4 +58,4 @@ I like the part of software nobody sees: the thing that fires at 3 a.m., retries
 
 ---
 
-<p align="center">Always automating something. Open to talk about automation, agents and AI.</p>
+<p align="center">Always automating something. If you are doing the same task for the third time, we should talk.</p>
