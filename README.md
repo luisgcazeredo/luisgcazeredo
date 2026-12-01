@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1500&color=0084FF&center=true&vCenter=true&width=600&height=70&lines=Lu%C3%ADs+Azeredo" alt="Luís Azeredo" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=Lu%C3%ADs%20Azeredo&fontSize=60&fontColor=0084FF&animation=fadeIn&fontAlignY=50" alt="Luís Azeredo" />
 </p>
 
 <p align="center">
@@ -17,20 +17,29 @@
 I like the part of software nobody sees: the thing that fires at 3 a.m., retries when it fails and tells you when it can't recover. Lately that means getting AI agents to do real work inside that machinery, not just chat next to it.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=7D8590&center=true&vCenter=true&width=700&height=40&lines=%3E+automating+the+boring+stuff+until+it+stops+needing+me;%3E+teaching+LLM+agents+to+use+real+tools;%3E+making+agents+ask+each+other+for+help;%3E+keeping+data+somewhere+sensible;%3E+learning+RAG+and+multi-agent+systems;%3E+learning+RLS+so+the+wrong+user+cannot+read+the+wrong+row;%3E+testing+automations+like+they+are+code" alt="automating, agents, data, learning" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&color=7D8590&center=true&vCenter=true&width=880&height=50&lines=%3E+automating+the+boring+stuff+until+it+stops+needing+me;%3E+webhooks+that+retry%2C+back+off+and+never+lose+a+lead;%3E+teaching+LLM+agents+to+use+real+tools;%3E+making+agents+ask+each+other+for+help;%3E+giving+each+agent+only+the+context+it+needs;%3E+prompts+that+survive+contact+with+messy+data;%3E+keeping+data+somewhere+sensible%3A+SQL%2C+Supabase%2C+Firebase;%3E+alerts%2C+so+I+hear+about+breakage+before+the+user+does;%3E+learning+RAG+and+multi-agent+systems;%3E+learning+RLS+so+the+wrong+user+cannot+read+the+wrong+row;%3E+testing+automations+like+they+are+code" alt="automating, agents, data, learning" />
 </p>
 
 On the study list: multi-agent systems, event-driven design, RAG and row-level security. Yes, I know "testing automations like code" sounds like something I should have been doing all along.
 
 ### Main project
 
+> [!IMPORTANT]
+> **Orkester** is my main project: an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and gives each agent a clean, focused context for its part of the job.
+>
+> Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams. Think of it as a small office where every employee is an LLM and, for once, the meetings are short.
+
 <p align="center">
   <a href="https://github.com/luisgcazeredo/orkester">
-    <img src="https://github-readme-stats-luis.vercel.app/api/pin/?username=luisgcazeredo&repo=orkester&theme=github_dark&show_owner=true" />
+    <img src="https://github-readme-stats-luis.vercel.app/api/pin/?username=luisgcazeredo&repo=orkester&theme=github_dark&show_owner=true&card_width=500" />
   </a>
 </p>
 
-**Orkester** is an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and each agent gets a clean, focused context for its part of the job. Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams.
+<p align="center">
+  <a href="https://github.com/luisgcazeredo/orkester"><img src="https://img.shields.io/badge/view_on_GitHub-0084FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/road_to-1.0-8957E5?style=for-the-badge" />
+</p>
 
 ### Stack
 
@@ -47,14 +56,15 @@ On the study list: multi-agent systems, event-driven design, RAG and row-level s
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats-luis.vercel.app/api/top-langs/?username=luisgcazeredo&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=luisgcazeredo&theme=github-dark&hide_border=true" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle"><img src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&card_width=350" /></td>
+    <td align="center" valign="middle"><img src="https://github-readme-stats-luis.vercel.app/api/top-langs/?username=luisgcazeredo&layout=compact&theme=github_dark&hide_border=true&card_width=350" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=luisgcazeredo&theme=github-dark&hide_border=true" /></td>
+  </tr>
+</table>
 
 ---
 
