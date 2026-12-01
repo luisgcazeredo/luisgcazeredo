@@ -10,8 +10,6 @@
   <a href="https://github.com/luisgcazeredo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
----
-
 ## What I do
 
 I build systems where software does the repetitive work and AI does the judgment calls: event-driven automations, agents that act on real tools, and the data layer underneath them.
@@ -22,8 +20,6 @@ I build systems where software does the repetitive work and AI does the judgment
 - **Data:** modeling and querying in SQL, Supabase (Postgres) and Firebase
 - **Observability:** logs, alerts and end-to-end checks, so a broken flow gets noticed before a user does
 
----
-
 ## Main project
 
 <p align="center">
@@ -33,8 +29,6 @@ I build systems where software does the repetitive work and AI does the judgment
 </p>
 
 **Orkester** is an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and each agent gets a clean, focused context for its part of the job. Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams.
-
----
 
 ## Stack
 
@@ -51,8 +45,6 @@ I build systems where software does the repetitive work and AI does the judgment
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 </p>
 
----
-
 ## Studying and building toward
 
 - Multi-agent systems: how to split work, share context and keep agents from stepping on each other
@@ -60,10 +52,6 @@ I build systems where software does the repetitive work and AI does the judgment
 - Retrieval and knowledge bases built on LLMs
 - Row-level security and access control in Postgres and Supabase
 - Testing automations the way you test code
-
----
-
-## GitHub in numbers
 
 <p align="center">
   <img height="170" src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
