@@ -1,4 +1,4 @@
-<h1 align="center">Luís Azeredo</h1>
+<h3 align="center">Luís Azeredo</h3>
 
 <p align="center">
   Automation &amp; AI engineering · agent orchestration · data<br/>
@@ -10,7 +10,7 @@
   <a href="https://github.com/luisgcazeredo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-## What I do
+### What I do
 
 I build systems where software does the repetitive work and AI does the judgment calls: event-driven automations, agents that act on real tools, and the data layer underneath them.
 
@@ -20,7 +20,7 @@ I build systems where software does the repetitive work and AI does the judgment
 - **Data:** modeling and querying in SQL, Supabase (Postgres) and Firebase
 - **Observability:** logs, alerts and end-to-end checks, so a broken flow gets noticed before a user does
 
-## Main project
+### Main project
 
 <p align="center">
   <a href="https://github.com/luisgcazeredo/orkester">
@@ -30,7 +30,7 @@ I build systems where software does the repetitive work and AI does the judgment
 
 **Orkester** is an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and each agent gets a clean, focused context for its part of the job. Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams.
 
-## Stack
+### Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,ts,js,py,nextjs,react,supabase,firebase,postgres,mysql,vercel,git,github,vscode&theme=dark" />
@@ -45,7 +45,7 @@ I build systems where software does the repetitive work and AI does the judgment
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 </p>
 
-## Studying and building toward
+### Studying and building toward
 
 - Multi-agent systems: how to split work, share context and keep agents from stepping on each other
 - Event-driven design, queues and idempotent automations
