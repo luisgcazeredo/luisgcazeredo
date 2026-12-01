@@ -16,18 +16,19 @@
 
 I like the part of software nobody sees: the thing that fires at 3 a.m., retries when it fails and tells you when it can't recover. Lately that means getting AI agents to do real work inside that machinery, not just chat next to it.
 
+Most of my days are some mix of three things. Wiring tools together with webhooks and APIs so a purchase, a form or a message sets off the right chain of events. Giving LLM agents hands, meaning tools, files and a way to talk to each other, and then keeping their context small enough that they stay useful. And making sure the data underneath is modeled well and the whole thing yells when it breaks.
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&color=7D8590&center=true&vCenter=true&width=880&height=50&lines=%3E+automating+the+boring+stuff+until+it+stops+needing+me;%3E+webhooks+that+retry%2C+back+off+and+never+lose+a+lead;%3E+teaching+LLM+agents+to+use+real+tools;%3E+making+agents+ask+each+other+for+help;%3E+giving+each+agent+only+the+context+it+needs;%3E+prompts+that+survive+contact+with+messy+data;%3E+keeping+data+somewhere+sensible%3A+SQL%2C+Supabase%2C+Firebase;%3E+alerts%2C+so+I+hear+about+breakage+before+the+user+does;%3E+learning+RAG+and+multi-agent+systems;%3E+learning+RLS+so+the+wrong+user+cannot+read+the+wrong+row;%3E+testing+automations+like+they+are+code" alt="automating, agents, data, learning" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&color=7D8590&center=true&vCenter=true&width=880&height=50&lines=%3E+automating+the+boring+stuff+until+it+stops+needing+me;%3E+webhooks+that+retry%2C+back+off+and+never+lose+a+lead;%3E+n8n+flows+with+error+branches%2C+because+things+will+break;%3E+ManyChat+funnels+that+talk+to+people+so+I+do+not+have+to;%3E+teaching+LLM+agents+to+use+real+tools;%3E+making+agents+ask+each+other+for+help;%3E+giving+each+agent+only+the+context+it+needs;%3E+prompts+that+survive+contact+with+messy+data;%3E+turning+podcasts+and+PDFs+into+searchable+knowledge;%3E+keeping+data+somewhere+sensible%3A+SQL%2C+Supabase%2C+Firebase;%3E+alerts%2C+so+I+hear+about+breakage+before+the+user+does;%3E+end-to-end+checks+that+submit+a+fake+lead+every+morning;%3E+learning+RAG+and+multi-agent+systems;%3E+learning+RLS+so+the+wrong+user+cannot+read+the+wrong+row;%3E+learning+event-driven+design+and+idempotent+jobs;%3E+testing+automations+like+they+are+code" alt="automating, agents, data, learning" />
 </p>
 
 On the study list: multi-agent systems, event-driven design, RAG and row-level security. Yes, I know "testing automations like code" sounds like something I should have been doing all along.
 
 ### Main project
 
-> [!IMPORTANT]
-> **Orkester** is my main project: an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and gives each agent a clean, focused context for its part of the job.
->
-> Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams. Think of it as a small office where every employee is an LLM and, for once, the meetings are short.
+**Orkester** is my main project: an orchestrator for AI agent terminals. It opens and connects Claude, Codex and shell sessions on one board, and gives each agent a clean, focused context for its part of the job.
+
+Agents can delegate to each other, share a kanban, run automation flows and be saved as reusable teams. Think of it as a small office where every employee is an LLM and, for once, the meetings are short.
 
 <p align="center">
   <a href="https://github.com/luisgcazeredo/orkester">
@@ -56,15 +57,14 @@ On the study list: multi-agent systems, event-driven design, RAG and row-level s
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" valign="middle"><img src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&card_width=350" /></td>
-    <td align="center" valign="middle"><img src="https://github-readme-stats-luis.vercel.app/api/top-langs/?username=luisgcazeredo&layout=compact&theme=github_dark&hide_border=true&card_width=350" /></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=luisgcazeredo&theme=github-dark&hide_border=true" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats-luis.vercel.app/api?username=luisgcazeredo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&card_width=350&line_height=20" />
+  <img src="https://github-readme-stats-luis.vercel.app/api/top-langs/?username=luisgcazeredo&layout=compact&theme=github_dark&hide_border=true&card_width=350" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=luisgcazeredo&theme=github-dark&hide_border=true&background=0D1117" />
+</p>
 
 ---
 
