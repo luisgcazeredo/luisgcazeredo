@@ -1,4 +1,6 @@
-<h3 align="center">Luís Azeredo</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1500&color=8957E5&center=true&vCenter=true&width=600&height=70&lines=Lu%C3%ADs+Azeredo" alt="Luís Azeredo" />
+</p>
 
 <p align="center">
   Automation &amp; AI engineering · agent orchestration · data<br/>
@@ -12,13 +14,14 @@
 
 ### What I do
 
-I build systems where software does the repetitive work and AI does the judgment calls: event-driven automations, agents that act on real tools, and the data layer underneath them.
+I like the part of software nobody sees: the thing that fires at 3 a.m., retries when it fails and tells you when it can't recover. Lately that means getting AI agents to do real work inside that machinery, not just chat next to it.
 
-- **Process automation:** webhooks, retries, error branches and scheduled jobs in n8n, and chat funnels in ManyChat
-- **Agent integration:** connecting LLM agents to APIs, files and each other, with the context each one needs and nothing more
-- **AI engineering:** prompt design, tool calling, LLM pipelines that turn messy content into structured data
-- **Data:** modeling and querying in SQL, Supabase (Postgres) and Firebase
-- **Observability:** logs, alerts and end-to-end checks, so a broken flow gets noticed before a user does
+| | |
+|---|---|
+| **Automate** | n8n flows, webhooks, schedules, ManyChat funnels |
+| **Orchestrate** | LLM agents with tools, shared context and clear hand-offs |
+| **Store** | SQL, Supabase (Postgres), Firebase |
+| **Watch** | logs, alerts and end-to-end checks that catch breakage early |
 
 ### Main project
 
